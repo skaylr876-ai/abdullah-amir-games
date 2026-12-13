@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="عالم عبدالله للألعاب والتحديات">
+  <title>عبدالله — عالم الألعاب</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161616'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' font-weight='700' fill='%23b9f227'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="nav-shell">
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" aria-label="الصفحة الرئيسية"><span>A</span></a>
+      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a class="active" href="#home">الرئيسية</a>
+        <a href="#games">الألعاب</a>
+        <a href="#challenge">التحدي</a>
+        <a class="nav-contact" href="#games">العب الآن <span>←</span></a>
+      </div>
+      <button class="rank-button" id="rank-button" type="button" aria-label="دخول الرتب">
+        <span id="rank-icon">🎮</span>
+        <span id="rank-name">لاعب</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span></span> عالمك الترفيهي هذا الأسبوع</p>
+        <h1 class="reveal">لعبت؟ <span>تحديت؟</span></h1>
+        <p class="hero-description reveal">اختبارات سريعة وألعاب ذهنية مصممة لتكسر الملل. اختر اللعبة، حط رقمك، وحاول تتفوق على نفسك.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#games">ابدأ اللعب <span>←</span></a>
+          <a class="button button-ghost" href="#challenge">تحدي اليوم</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="صورة فنية لألعاب فيديو">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="portrait-frame">
+          <div class="portrait-grid"></div>
+          <div class="game-console">
+            <div class="console-screen">
+              <div class="pixel-sun"></div>
+              <div class="pixel-mountains"></div>
+              <b>LEVEL<br>01</b>
+            </div>
+            <div class="console-controls">
+              <i class="dpad"></i>
+              <i class="buttons"><em></em><em></em></i>
+            </div>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+        </div>
+        <div class="floating-tag tag-one">+20 ألعاب</div>
+        <div class="floating-tag tag-two">SCORE 999</div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="أصناف الألعاب">
+      <div class="marquee-track">
+        <span>ألعاب ذهنية</span><b>✦</b>
+        <span>تحديات سرعة</span><b>✦</b>
+        <span>ألغاز</span><b>✦</b>
+        <span>لوحي</span><b>✦</b>
+        <span>ألعاب ذهنية</span><b>✦</b>
+        <span>تحديات سرعة</span><b>✦</b>
+        <span>ألغاز</span><b>✦</b>
+        <span>لوحي</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="work section" id="games">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-kicker">اختَر تحديك</p>
+          <h2>الألعاب المميزة</h2>
+        </div>
+        <p>تحديات خفيفة وسريعة، بلا تحميل وبلا تعقيد.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-large reveal" data-game="reaction">
+          <div class="project-visual visual-one reaction-preview">
+            <div class="reaction-target">!</div>
+            <div class="preview-copy">
+              <small>تحدي السرعة</small>
+              <strong>اضغط بأسرع وقت</strong>
+            </div>
+          </div>
+          <div class="project-info">
+            <div><p>مهارة واختبار رد فعل</p><h3>تحدي النقر السريع</h3></div>
+            <button class="play-button" type="button" aria-label="تشغيل تحدي النقر السريع">↙</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-game="memory">
+          <div class="project-visual visual-two">
+            <div class="memory-preview" aria-hidden="true">
+              <span>★</span><span>●</span><span>?</span><span>◆</span>
+              <span>●</span><span>★</span><span>◆</span><span>?</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div><p>تركيز وذاكرة</p><h3>طابق الرموز</h3></div>
+            <button class="play-button" type="button" aria-label="تشغيل لعبة طابق الرموز">↙</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-game="xo">
+          <div class="project-visual visual-three">
+            <div class="xo-preview" aria-hidden="true">
+              <span>X</span><span>O</span><span></span>
+              <span></span><span>X</span><span>O</span>
+              <span>X</span><span></span><span>O</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div><p>لعبة لوحية كلاسيكية</p><h3>إكس أو</h3></div>
+            <button class="play-button" type="button" aria-label="تشغيل لعبة إكس أو">↙</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="challenge">
+      <div class="about-card reveal">
+        <p class="section-kicker">تحدي اليوم</p>
+        <h2>احط رقمك.<br>وحاول تحسنها.</h2>
+        <p class="about-text">الأفضل دائمًا هو التحدي القادم. استخدم لوحة الألعاب واحتفظ برقمك الشخصي.</p>
+        <div class="stats">
+          <div><strong data-count="20">0</strong><span>تحدي متاح</span></div>
+          <div><strong data-count="999">0</strong><span>أعلى هدف</span></div>
+          <div><strong data-count="3">0</strong><span>ألعاب جاهزة</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="qr-section section" id="qr">
+      <div class="qr-card reveal">
+        <div>
+          <p class="section-kicker">مسح وتشغيل</p>
+          <h2>افتح الموقع من هاتفك</h2>
+          <p>امسح رمز QR للوصول إلى عالم عبدالله للألعاب.</p>
+        </div>
+        <div class="qr-box">
+          <img src="qr-site.png" alt="رمز QR للموقع">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span>A</span></a>
+    <p>© 2026 عالم عبدالله</p>
+    <div><a href="#games">الألعاب</a><a href="#challenge">التحديات</a></div>
+  </footer>
+
+  <dialog class="game-modal" id="game-modal">
+    <div class="modal-head">
+      <div>
+        <p class="section-kicker" id="modal-kicker">تحدي الألعاب</p>
+        <h2 id="modal-title">اسم اللعبة</h2>
+      </div>
+      <button class="modal-close" type="button" aria-label="إغلاق اللعبة">×</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </dialog>
+
+  <dialog class="rank-modal" id="rank-modal">
+    <button class="modal-close rank-close" type="button" aria-label="إغلاق">×</button>
+    <p class="section-kicker">نظام الرتب</p>
+    <h2 id="rank-title">دخول الرتبة</h2>
+    <div class="rank-list" aria-label="الرتب">
+      <span>🎮 لاعب</span>
+      <span>⭐ مميز</span>
+      <span>🛡 مشرف</span>
+      <span class="manager-rank">👑 المدير</span>
+    </div>
+    <form id="rank-form">
+      <label for="rank-code">رمز الرتبة</label>
+      <input id="rank-code" type="password" inputmode="numeric" maxlength="8" placeholder="ادخل الرمز" autocomplete="off">
+      <button class="rank-submit" type="submit">تأكيد الرتبة</button>
+    </form>
+    <p class="rank-message" id="rank-message"></p>
+  </dialog>
+
+  <dialog class="manager-modal" id="manager-modal">
+    <button class="modal-close manager-close" type="button" aria-label="إغلاق لوحة المدير">×</button>
+    <p class="section-kicker">لوحة التحكم</p>
+    <h2>لوحة المدير 👑</h2>
+    <label for="screen-message">اكتب الكلمة أو الرسالة</label>
+    <input id="screen-message" type="text" maxlength="120" placeholder="اكتب شيء يظهر بالشاشة كاملة">
+    <button class="rank-submit" id="show-screen-message" type="button">إظهار على الشاشة كاملة</button>
+  </dialog>
+
+  <div class="welcome-screen" id="welcome-screen" aria-live="polite">
+    <button type="button" id="welcome-close" aria-label="إغلاق الترحيب">×</button>
+    <p>مرحبا بك في موقع</p>
+    <h1>عبدالله امير</h1>
+  </div>
+
+  <div class="full-screen-message" id="full-screen-message" aria-live="assertive">
+    <button type="button" id="full-screen-close" aria-label="إغلاق الرسالة">×</button>
+    <span id="full-screen-text"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
