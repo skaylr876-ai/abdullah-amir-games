@@ -24,10 +24,6 @@
         <a href="#challenge">التحدي</a>
         <a class="nav-contact" href="#games">العب الآن <span>←</span></a>
       </div>
-      <button class="rank-button" id="rank-button" type="button" aria-label="دخول الرتب">
-        <span id="rank-icon">🎮</span>
-        <span id="rank-name">لاعب</span>
-      </button>
     </nav>
   </header>
 
@@ -146,18 +142,6 @@
       </div>
     </section>
 
-    <section class="qr-section section" id="qr">
-      <div class="qr-card reveal">
-        <div>
-          <p class="section-kicker">مسح وتشغيل</p>
-          <h2>افتح الموقع من هاتفك</h2>
-          <p>امسح رمز QR للوصول إلى عالم عبدالله للألعاب.</p>
-        </div>
-        <div class="qr-box">
-          <img src="qr-site.png" alt="رمز QR للموقع">
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
@@ -177,43 +161,6 @@
     <div class="modal-body" id="modal-body"></div>
   </dialog>
 
-  <dialog class="rank-modal" id="rank-modal">
-    <button class="modal-close rank-close" type="button" aria-label="إغلاق">×</button>
-    <p class="section-kicker">نظام الرتب</p>
-    <h2 id="rank-title">دخول الرتبة</h2>
-    <div class="rank-list" aria-label="الرتب">
-      <span>🎮 لاعب</span>
-      <span>⭐ مميز</span>
-      <span>🛡 مشرف</span>
-      <span class="manager-rank">👑 المدير</span>
-    </div>
-    <form id="rank-form">
-      <label for="rank-code">رمز الرتبة</label>
-      <input id="rank-code" type="password" inputmode="numeric" maxlength="8" placeholder="ادخل الرمز" autocomplete="off">
-      <button class="rank-submit" type="submit">تأكيد الرتبة</button>
-    </form>
-    <p class="rank-message" id="rank-message"></p>
-  </dialog>
-
-  <dialog class="manager-modal" id="manager-modal">
-    <button class="modal-close manager-close" type="button" aria-label="إغلاق لوحة المدير">×</button>
-    <p class="section-kicker">لوحة التحكم</p>
-    <h2>لوحة المدير 👑</h2>
-    <label for="screen-message">اكتب الكلمة أو الرسالة</label>
-    <input id="screen-message" type="text" maxlength="120" placeholder="اكتب شيء يظهر بالشاشة كاملة">
-    <button class="rank-submit" id="show-screen-message" type="button">إظهار على الشاشة كاملة</button>
-  </dialog>
-
-  <div class="welcome-screen" id="welcome-screen" aria-live="polite">
-    <button type="button" id="welcome-close" aria-label="إغلاق الترحيب">×</button>
-    <p>مرحبا بك في موقع</p>
-    <h1>عبدالله امير</h1>
-  </div>
-
-  <div class="full-screen-message" id="full-screen-message" aria-live="assertive">
-    <button type="button" id="full-screen-close" aria-label="إغلاق الرسالة">×</button>
-    <span id="full-screen-text"></span>
-  </div>
 
   <script src="script.js"></script>
 </body>
